@@ -1,0 +1,84 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4b3eff;
+  height: 100vh;
+}
+.img {
+  margin-bottom: 38px;
+}
+.card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 50px;
+  text-align: center;
+  width: 669px;
+  height: 500px;
+  box-shadow: 20px 20px 15px 5px #2b359440;
+}
+h2 {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 40px;
+  line-height: 100%;
+  width: 466px;
+  letter-spacing: 0%;
+  margin-left: 70px;
+  margin-bottom: 29px;
+}
+
+h3 {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 24px;
+  line-height: 100%;
+  margin-bottom: 17px;
+  letter-spacing: 0%;
+}
+
+.email {
+  font-family: Inria Serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+  margin-bottom: 17px;
+}
+
+.joy {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 22px;
+}
+
+.btn {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  padding: 17px 42px;
+  background: #533ff0;
+  border-radius: 20px;
+  border: none;
+  color: whitesmoke;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
